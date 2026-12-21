@@ -10,8 +10,8 @@ body {
   align-items: center;
   justify-content: center;
   padding: 24px;
-  background-color: #0d0d0d;
-  color: #f2f2f2;
+  background-color: #f6f5f2;
+  color: #2b2b2b;
   font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
 }
 
@@ -30,7 +30,7 @@ h1 {
 
 .subtitle {
   font-size: 0.95rem;
-  color: #a8a8a8;
+  color: #7a7a7a;
   margin-bottom: 32px;
 }
 
@@ -41,10 +41,10 @@ h1 {
   justify-content: center;
   padding: 32px 28px;
   margin-bottom: 28px;
-  background-color: #1f1f1f;
-  border: 1px solid #2e2e2e;
+  background-color: #ffffff;
+  border: 1px solid #e6e3dc;
   border-radius: 16px;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
 }
 
 .topic {
@@ -54,7 +54,7 @@ h1 {
 }
 
 .topic.placeholder {
-  color: #8a8a8a;
+  color: #b0aca4;
 }
 
 .topic.show {
@@ -77,8 +77,8 @@ button {
   font-size: 1rem;
   font-weight: 600;
   font-family: inherit;
-  color: #0d0d0d;
-  background-color: #5eead4;
+  color: #ffffff;
+  background-color: #166534;
   border: none;
   border-radius: 999px;
   cursor: pointer;
@@ -86,7 +86,7 @@ button {
 }
 
 button:hover {
-  background-color: #99f6e4;
+  background-color: #444444;
 }
 
 button:active {
@@ -94,6 +94,6 @@ button:active {
 }
 
 button:focus-visible {
-  outline: 3px solid #5eead4;
+  outline: 3px solid #c9c4b8;
   outline-offset: 3px;
 }
