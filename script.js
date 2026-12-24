@@ -33,7 +33,7 @@ function pickTopic() {
   void topicEl.offsetWidth;
   topicEl.classList.add("show");
 
-  buttonEl.textContent = "다른 소재 뽑기";
+  buttonEl.textContent = "새로운 소재 뽑기";
 }
 
 buttonEl.addEventListener("click", pickTopic);
